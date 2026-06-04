@@ -1,0 +1,22 @@
+{
+  "name": "Blueditel",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "files.autoSave": "off",
+        "files.autoSaveDelay": 0,
+        "editor.formatOnSave": false,
+
+        "editor.minimap.enabled": false,
+        "workbench.startupEditor": "none"
+      },
+
+      "extensions": [
+        "xyz.local-history",
+        "eamodio.gitlens"
+      ]
+    }
+  }
+}
